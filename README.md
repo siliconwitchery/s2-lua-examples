@@ -15,6 +15,15 @@ Minimal starting points for individual sensors. Each one reads the sensor and se
 | sparkfun_cap1203.lua | Detects touches on three capacitive touch pads.                 | CAP1203&nbsp;[📖](https://cdn.sparkfun.com/assets/c/9/f/2/c/CAP1203_Data_Sheet.pdf)&nbsp;[🛍️](https://www.sparkfun.com/sparkfun-capacitive-touch-slider-cap1203-qwiic.html)                                                                                                        |
 | sparkfun_vcnl4040.lua | Measures ambient light.                                        | VCNL4040&nbsp;[📖](https://cdn.sparkfun.com/assets/2/3/8/f/c/VCNL4040_Datasheet.pdf)&nbsp;[🛍️](https://www.sparkfun.com/sparkfun-proximity-sensor-breakout-20cm-vcnl4040-qwiic.html)                                                                                               |
 
+## Display examples
+
+Drawings and animations on SPI displays.
+
+| Name                 | Description                                                                                                                                                                          | Display                                                                                                                                                       |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| comic-panel.lua      | A comic book panel on a 7.3" color e-paper display. A "POW!" bursts out of a spiky explosion, with speed lines and halftone dots behind it, and the explosion changes with every run | Inky Impression 7.3"&nbsp;[📖](https://cdn.shopify.com/s/files/1/0174/1800/files/inky_impression_73_spectra_schematic.pdf?v=1745854872)&nbsp;[🛍️](https://shop.pimoroni.com/products/inky-impression?variant=55186435244411) |
+| sunset-animation.lua | A sun that sets and rises over a shimmering sea on a small color display. The sky darkens as it sets, then stars come out and twinkle, and shooting stars cross the sky              | ST7789&nbsp;[📖](https://newhavendisplay.com/content/datasheets/ST7789V.pdf)&nbsp;[🛍️](https://www.adafruit.com/product/5394)                                  |
+
 ## Applications
 
 Complete projects combining several devices, ready to adapt for real deployments.
