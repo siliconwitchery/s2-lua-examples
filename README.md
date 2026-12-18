@@ -1,5 +1,8 @@
 # Lua examples
 
+> [!IMPORTANT]
+> These examples have moved to the [S2 examples](https://docs.siliconwitchery.com/pages/superstack/examples/) in the docs, which add each example's wiring and an explanation of its code. This repository is archived and no longer updated.
+
 ## Sensor examples
 
 Minimal starting points for individual sensors. Each one reads the sensor and sends the values to a web service. Set `SERVER_URL` at the top of the file to the address that receives them.
